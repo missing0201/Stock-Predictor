@@ -19,4 +19,4 @@ class Extractor:
         self.sp500["Tomorrow"] = self.sp500["Close"].shift(-1)
         self.sp500["Increased"] = (self.sp500["Close"] > self.sp500["Tomorrow"]).astype(int)
 
-        return self.sp500.loc["1997-01-01":].copy()
+        return self.sp500.loc["2000-01-01":].copy()
